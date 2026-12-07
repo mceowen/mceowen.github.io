@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://mceowen.space/papers/trajopt/"/>
   <meta property="og:image" content="https://mceowen.space/papers/trajopt/static/images/thumb.png"/>
   <link rel="canonical" href="https://mceowen.space/papers/trajopt/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23131519'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ff9d5c'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1f3d'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
   <link rel="stylesheet" href="../autoscvx_jgcd/static/css/bulma.min.css">
   <link rel="stylesheet" href="../autoscvx_jgcd/static/css/index.css">
@@ -18,15 +18,15 @@
     .responsive-icon { width: 150px; height: 150px; }
     @media (max-width: 1000px) { .responsive-icon { width: 75px; height: 75px; } }
     @media (max-width: 600px) { .responsive-icon { width: 50px; height: 50px; } }
-    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #b8b8b8; }
-    .back-link:hover, .content a:hover, .author-block a:hover { color: #ff9d5c; }
-    .content a { color: #ffffff; text-decoration: underline; text-underline-offset: 0.18em; }
+    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #626977; }
+    .back-link:hover, .content a:hover, .author-block a:hover { color: #163a78; }
+    .content a { color: #1f4e9c; text-decoration: underline; text-decoration-color: rgba(31, 78, 156, 0.35); text-underline-offset: 0.18em; }
     .content figure { margin: 0 0 1.6em; }
     .content pre { margin-bottom: 1.2em; }
-    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #9a9a9a; border-radius: 999px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #ffffff; }
-    .pill:hover { color: #131519; background: #ffffff; border-color: #ffffff; }
-    .pill--solid { color: #131519; background: #ffffff; border-color: #ffffff; }
-    .pill--solid:hover { background: #ff9d5c; border-color: #ff9d5c; }
+    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #c9cdd6; border-radius: 5px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #0f1f3d; background: #ffffff; }
+    .pill:hover { color: #0f1f3d; background: #f6f7f9; border-color: #0f1f3d; }
+    .pill--solid { color: #ffffff; background: #0f1f3d; border-color: #0f1f3d; }
+    .pill--solid:hover { color: #ffffff; background: #1f4e9c; border-color: #1f4e9c; }
     @media (max-width: 768px) { .section { padding: 2rem 1.25rem; } .hero-body { padding: 2rem 1.25rem; } .back-link { margin-left: 20px; } }
   </style>
 </head>
@@ -39,17 +39,17 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: white">TrajOpt</h1>
-          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #999999">A Python Library for Multiphase Trajectory Optimization</h2>
+          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: #0f1f3d">TrajOpt</h1>
+          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #626977">A Python Library for Multiphase Trajectory Optimization</h2>
           <div class="is-size-5 publication-authors">
               <span class="author-block"><a href="/" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Skye Mceowen</a>,</span>
-              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Carlos J. Morales,</span>
-              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Pranav Ramasahayam</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">Carlos J. Morales,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">Pranav Ramasahayam</span>
           </div>
           <div class="is-size-5 publication-authors">
             <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px)">Open source, MIT license</span>
           </div>
-          <hr style="border-top: 1px solid #ffffff; margin-top: 1rem; margin-bottom: 1rem;">
+          <hr style="border-top: 1px solid #c9cdd6; margin-top: 1rem; margin-bottom: 1rem;">
           <div style="margin-top: 2rem;">
             <a class="pill pill--solid" href="https://github.com/mceowen/trajopt" target="_blank" rel="noopener">GitHub</a>
             <a class="pill" href="https://pypi.org/project/trajopt/" target="_blank" rel="noopener">PyPI</a>
@@ -62,45 +62,45 @@
 
 <section class="section" id="overview">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Overview</h2>
-    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">TrajOpt is a Python library for multiphase trajectory optimization using sequential convex programming (SCP). It provides a common implementation and analysis framework for the trajectory optimization problems in my dissertation, with built-in support for entry, descent, and landing. Its design separates the vehicle model from the mission, the numerical method, and the analysis, so each can be changed without rewriting the others.</p>
-    <pre style="font-size: clamp(13px, 1vw, 16px); background: #0b0c0f; border: 1px solid #2e333d; color: #f1f1f1; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">pip install trajopt</code></pre>
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Overview</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">TrajOpt is a Python library for multiphase trajectory optimization using sequential convex programming (SCP). It provides a common implementation and analysis framework for the trajectory optimization problems in my dissertation, with built-in support for entry, descent, and landing. Its design separates the vehicle model from the mission, the numerical method, and the analysis, so each can be changed without rewriting the others.</p>
+    <pre style="font-size: clamp(13px, 1vw, 16px); background: #f6f7f9; border: 1px solid #e2e4e9; color: #1d222b; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">pip install trajopt</code></pre>
   </div>
 </section>
 
 <section class="section" id="design">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Design</h2>
-    <ul style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;"><li><b>Problems are assembled from phases.</b> A model holds reusable continuous-time functions (dynamics, constraints, costs). A mission selects functions and supplies vehicle and scenario parameters. Phases are linked by couplings such as state and time continuity.</li><li><b>Methods are composed from modules.</b> Each block of the SCP loop (discretization, convexification, trust region, penalties, initial guess, convergence) is a module chosen in the configuration.</li><li><b>Algorithm flows chain methods.</b> A problem can be solved by a sequence of stages, each warm-starting the next.</li></ul>
-    <img src="static/images/trajopt_diagram.png" alt="TrajOpt architecture: models and missions define a multiphase problem, modular methods solve it, and analyses verify the result" style="display: block; width: 100%; max-width: 900px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Design</h2>
+    <ul style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;"><li><b>Problems are assembled from phases.</b> A model holds reusable continuous-time functions (dynamics, constraints, costs). A mission selects functions and supplies vehicle and scenario parameters. Phases are linked by couplings such as state and time continuity.</li><li><b>Methods are composed from modules.</b> Each block of the SCP loop (discretization, convexification, trust region, penalties, initial guess, convergence) is a module chosen in the configuration.</li><li><b>Algorithm flows chain methods.</b> A problem can be solved by a sequence of stages, each warm-starting the next.</li></ul>
+    <img src="static/images/trajopt_diagram.png" alt="TrajOpt architecture: models and missions define a multiphase problem, modular methods solve it, and analyses verify the result" style="display: block; width: 100%; max-width: 900px; margin: 10px auto 24px; padding: 10px; background: #fff; border: 1px solid #e2e4e9; border-radius: 6px;">
   </div>
 </section>
 
 <section class="section" id="quick-start">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Quick Start</h2>
-    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Models are ordinary Python functions. A YAML file selects them and sets the mission, method, and analysis parameters.</p>
-    <pre style="font-size: clamp(13px, 1vw, 16px); background: #0b0c0f; border: 1px solid #2e333d; color: #f1f1f1; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">from trajopt.trajectory_analyzer import TrajectoryAnalyzer
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Quick Start</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">Models are ordinary Python functions. A YAML file selects them and sets the mission, method, and analysis parameters.</p>
+    <pre style="font-size: clamp(13px, 1vw, 16px); background: #f6f7f9; border: 1px solid #e2e4e9; color: #1d222b; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">from trajopt.trajectory_analyzer import TrajectoryAnalyzer
 
 traj = TrajectoryAnalyzer("config.yaml")
 traj.solve()
 data = traj.analyze()
 traj.plot(data)</code></pre>
-    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">The analysis re-propagates the optimized controls through the nonlinear dynamics and evaluates constraint residuals. It can be a single solve, a Monte Carlo dispersion, or a comparison of methods on the same problem.</p>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">The analysis re-propagates the optimized controls through the nonlinear dynamics and evaluates constraint residuals. It can be a single solve, a Monte Carlo dispersion, or a comparison of methods on the same problem.</p>
   </div>
 </section>
 
 <section class="section" id="methods">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Methods</h2>
-    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">The base method is AutoSCvx, which tunes its own constraint penalty weights. The discretization options are multiple shooting and global and hp pseudospectral collocation. Convex subproblems are modeled with CVXPY and solved with PIQP, Clarabel, QOCO, or ECOS. Model functions are written in JAX, which supplies the Jacobians by automatic differentiation.</p>
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Methods</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">The base method is AutoSCvx, which tunes its own constraint penalty weights. The discretization options are multiple shooting and global and hp pseudospectral collocation. Convex subproblems are modeled with CVXPY and solved with PIQP, Clarabel, QOCO, or ECOS. Model functions are written in JAX, which supplies the Jacobians by automatic differentiation.</p>
   </div>
 </section>
 
 <section class="section" id="included-examples">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Included Examples</h2>
-    <ul style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;"><li><b>Mars:</b> guided entry, entry plus parachute descent, and full entry, descent, and powered descent as linked phases.</li><li><b>Earth:</b> maximum-crossrange entry for three vehicles.</li><li><b>Powered descent:</b> a six-degree-of-freedom lander with state-triggered constraints and a two-phase landing flip.</li><li><b>Beyond EDL:</b> a many-revolution solar-sail orbit transfer and small benchmarks (unicycle, quadrotor, car, cart-pole, perching glider).</li></ul>
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Included Examples</h2>
+    <ul style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;"><li><b>Mars:</b> guided entry, entry plus parachute descent, and full entry, descent, and powered descent as linked phases.</li><li><b>Earth:</b> maximum-crossrange entry for three vehicles.</li><li><b>Powered descent:</b> a six-degree-of-freedom lander with state-triggered constraints and a two-phase landing flip.</li><li><b>Beyond EDL:</b> a many-revolution solar-sail orbit transfer and small benchmarks (unicycle, quadrotor, car, cart-pole, perching glider).</li></ul>
   </div>
 </section>
 
@@ -109,7 +109,7 @@ traj.plot(data)</code></pre>
     <div class="columns is-centered">
       <div class="column is-8">
         <div class="content">
-          <p style="font-family: 'Computer Modern Sans'; color: #b8b8b8;"><a href="/publications/" style="color: #ffffff;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #ffffff;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
+          <p style="font-family: 'Computer Modern Sans'; color: #626977;"><a href="/publications/" style="color: #1f4e9c;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #1f4e9c;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
         </div>
       </div>
     </div>

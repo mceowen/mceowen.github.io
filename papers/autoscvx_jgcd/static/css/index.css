@@ -1,17 +1,17 @@
 body {
-  background-color: #131519;
-  color: #131519;
+  background-color: #ffffff;
+  color: #1d222b;
   width: 90%; /* Adjust this value as needed */
   margin: 0 auto; /* This centers the body */
   padding: 0;
 }
 
 .is-size-5.publication-authors {
-  color: white;
+  color: #1d222b;
 }
 
 html {
-  background-color: #131519;
+  background-color: #ffffff;
 }
 
 html, body {
@@ -28,11 +28,11 @@ html, body {
 }
 
 #abstract {
-  color: white;
+  color: #1d222b;
 }
 
 .author-block a {
-  color: white;
+  color: #1f4e9c;
 }
 
 .footer .icon-link {
@@ -41,7 +41,7 @@ html, body {
 }
 
 .footer {
-  background-color: #131519; /* Add this line */
+  background-color: #ffffff; /* Add this line */
 }
 
 #abstract h2 {
@@ -96,12 +96,12 @@ html, body {
 } */
 
 .external-link img {
-  border: 2px solid black; /* Adjust this value to your liking */
+  border: 1px solid #c9cdd6; /* Adjust this value to your liking */
 }
 
 .footer .content p {
   text-align: left; /* Aligns the text to the left */
-  color: #999999; /* Makes the text darker */
+  color: #626977; /* Makes the text darker */
 }
 
 .fab.fa-github {
@@ -109,7 +109,7 @@ html, body {
 }
 
 .external-link span {
-  color: #ffffff; /* Makes the text white */
+  color: #1f4e9c; /* Makes the text white */
 }
 
 .external-link {
@@ -149,8 +149,8 @@ html, body {
 
 
 .publication-subtitle {
-  /* Make light grey */
-  color: #999999;
+  /* Make grey */
+  color: #626977;
 }
 
 .publication-banner {
@@ -171,11 +171,11 @@ html, body {
 }
 
 #abstract h2.title {
-  color: #999999;
+  color: #0f1f3d;
 }
 #BibTeX pre, #BibTeX code {
-  background-color: #131519;
-  color: #ffffff;
+  background-color: #f6f7f9;
+  color: #1d222b;
 }
 
 .publication-header .hero-body {

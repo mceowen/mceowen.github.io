@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://mceowen.space/papers/autoscvx_scitech/"/>
   <meta property="og:image" content="https://mceowen.space/papers/autoscvx_scitech/static/images/paper.png"/>
   <link rel="canonical" href="https://mceowen.space/papers/autoscvx_scitech/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23131519'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ff9d5c'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1f3d'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
   <link rel="stylesheet" href="../autoscvx_jgcd/static/css/bulma.min.css">
   <link rel="stylesheet" href="../autoscvx_jgcd/static/css/index.css">
@@ -18,15 +18,15 @@
     .responsive-icon { width: 150px; height: 150px; }
     @media (max-width: 1000px) { .responsive-icon { width: 75px; height: 75px; } }
     @media (max-width: 600px) { .responsive-icon { width: 50px; height: 50px; } }
-    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #b8b8b8; }
-    .back-link:hover, .content a:hover, .author-block a:hover { color: #ff9d5c; }
-    .content a { color: #ffffff; text-decoration: underline; text-underline-offset: 0.18em; }
+    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #626977; }
+    .back-link:hover, .content a:hover, .author-block a:hover { color: #163a78; }
+    .content a { color: #1f4e9c; text-decoration: underline; text-decoration-color: rgba(31, 78, 156, 0.35); text-underline-offset: 0.18em; }
     .content figure { margin: 0 0 1.6em; }
     .content pre { margin-bottom: 1.2em; }
-    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #9a9a9a; border-radius: 999px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #ffffff; }
-    .pill:hover { color: #131519; background: #ffffff; border-color: #ffffff; }
-    .pill--solid { color: #131519; background: #ffffff; border-color: #ffffff; }
-    .pill--solid:hover { background: #ff9d5c; border-color: #ff9d5c; }
+    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #c9cdd6; border-radius: 5px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #0f1f3d; background: #ffffff; }
+    .pill:hover { color: #0f1f3d; background: #f6f7f9; border-color: #0f1f3d; }
+    .pill--solid { color: #ffffff; background: #0f1f3d; border-color: #0f1f3d; }
+    .pill--solid:hover { color: #ffffff; background: #1f4e9c; border-color: #1f4e9c; }
     @media (max-width: 768px) { .section { padding: 2rem 1.25rem; } .hero-body { padding: 2rem 1.25rem; } .back-link { margin-left: 20px; } }
   </style>
 </head>
@@ -39,8 +39,8 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: white">Auto-Tuned Primal-Dual Successive Convexification</h1>
-          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #999999">for Hypersonic Reentry Guidance</h2>
+          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: #0f1f3d">Auto-Tuned Primal-Dual Successive Convexification</h1>
+          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #626977">for Hypersonic Reentry Guidance</h2>
           <div class="is-size-5 publication-authors">
               <span class="author-block"><a href="/" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Skye Mceowen</a>,</span>
               <span class="author-block"><a href="https://www.linkedin.com/in/daniel-calderone-5753458b/" target="_blank" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Daniel J. Calderone</a>,</span>
@@ -53,7 +53,7 @@
           <div class="is-size-5 publication-authors">
             <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px)">AIAA SciTech 2025 Forum, Paper 1317. Winner of the Best Graduate Student Paper Award (GNC) and the Best Professional Paper Award (Atmospheric Flight Mechanics)</span>
           </div>
-          <hr style="border-top: 1px solid #ffffff; margin-top: 1rem; margin-bottom: 1rem;">
+          <hr style="border-top: 1px solid #c9cdd6; margin-top: 1rem; margin-bottom: 1rem;">
           <div class="publication-links" style="display: flex; justify-content: center; margin-top: 3rem;">
             <a href="https://doi.org/10.2514/6.2025-1317" target="_blank" class="external-link" style="margin: 0 18px;">
               <div style="display: flex; flex-direction: column; align-items: center;">
@@ -72,15 +72,15 @@
 
 <section class="section" id="abstract">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Abstract</h2>
-    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">This paper presents auto-tuned primal-dual successive convexification (Auto-SCvx), an algorithm designed to reliably achieve dynamically-feasible trajectory solutions for constrained hypersonic reentry optimal control problems across a large mission parameter space. In Auto-SCvx, we solve a sequence of convex subproblems until convergence to a solution of the original nonconvex problem. This method iteratively optimizes dual variables in closed-form in order to update the penalty hyperparameters used in the primal variable updates. A benefit of this method is that it is auto-tuning, and requires no hand-tuning by the user with respect to the constraint penalty weights. Several example hypersonic reentry problems are posed and solved using this method, and comparative studies are conducted against current methods. In these numerical studies, our algorithm demonstrates equal and often improved performance while not requiring hand-tuning of penalty hyperparameters.</p>
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Abstract</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">This paper presents auto-tuned primal-dual successive convexification (Auto-SCvx), an algorithm designed to reliably achieve dynamically-feasible trajectory solutions for constrained hypersonic reentry optimal control problems across a large mission parameter space. In Auto-SCvx, we solve a sequence of convex subproblems until convergence to a solution of the original nonconvex problem. This method iteratively optimizes dual variables in closed-form in order to update the penalty hyperparameters used in the primal variable updates. A benefit of this method is that it is auto-tuning, and requires no hand-tuning by the user with respect to the constraint penalty weights. Several example hypersonic reentry problems are posed and solved using this method, and comparative studies are conducted against current methods. In these numerical studies, our algorithm demonstrates equal and often improved performance while not requiring hand-tuning of penalty hyperparameters.</p>
   </div>
 </section>
 
 <section class="section" id="journal-version">
   <div class="container is-max-desktop content">
-    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Journal Version</h2>
-    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">This paper was extended for the Journal of Guidance, Control, and Dynamics. The <a href="/papers/autoscvx_jgcd/">journal version page</a> has animations of the penalty weights adapting during a solve.</p>
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #0f1f3d;">Journal Version</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: #1d222b;">This paper was extended for the Journal of Guidance, Control, and Dynamics. The <a href="/papers/autoscvx_jgcd/">journal version page</a> has animations of the penalty weights adapting during a solve.</p>
   </div>
 </section>
 
@@ -89,7 +89,7 @@
     <div class="columns is-centered">
       <div class="column is-8">
         <div class="content">
-          <p style="font-family: 'Computer Modern Sans'; color: #b8b8b8;"><a href="/publications/" style="color: #ffffff;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #ffffff;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
+          <p style="font-family: 'Computer Modern Sans'; color: #626977;"><a href="/publications/" style="color: #1f4e9c;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #1f4e9c;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
         </div>
       </div>
     </div>
