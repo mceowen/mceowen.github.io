@@ -24,11 +24,11 @@ author:
   avatar           : "headshot2.jpeg" # "skye.jpg" # Place an image in /images/ and reference it here
   name             : "Skye Mceowen"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. Candidate in the Autonomous Controls Laboratory at the University of Washington"
-  location         : "Seattle, WA"
-  employer         : "University of Washington"
+  bio              : "Guidance, Navigation and Control Engineer"
+  location         : "Los Angeles, CA"
+  employer         : # left blank on purpose
   uri              : # URL
-  email            : "skye [at] mceowen [dot] io" 
+  email            : "skye [at] mceowen [dot] space" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile

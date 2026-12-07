@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto-Tuned Primal-Dual Successive Convexification for Powered Descent Guidance | Skye Mceowen</title>
+  <meta name="description" content="Auto-Tuned Primal-Dual Successive Convexification for Powered Descent Guidance. AIAA SciTech 2026 Forum, Paper 0972.">
+  <meta property="og:title" content="Auto-Tuned Primal-Dual Successive Convexification for Powered Descent Guidance"/>
+  <meta property="og:description" content="AIAA SciTech 2026 Forum, Paper 0972"/>
+  <meta property="og:url" content="https://mceowen.space/papers/pdg_scitech/"/>
+  <meta property="og:image" content="https://mceowen.space/papers/pdg_scitech/static/images/paper.png"/>
+  <link rel="canonical" href="https://mceowen.space/papers/pdg_scitech/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2b2b'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23f4f4f4'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
+  <link rel="stylesheet" href="../autoscvx_jgcd/static/css/bulma.min.css">
+  <link rel="stylesheet" href="../autoscvx_jgcd/static/css/index.css">
+  <style>
+    .responsive-icon { width: 150px; height: 150px; }
+    @media (max-width: 1000px) { .responsive-icon { width: 75px; height: 75px; } }
+    @media (max-width: 600px) { .responsive-icon { width: 50px; height: 50px; } }
+    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #b8b8b8; }
+    .back-link:hover, .content a:hover, .author-block a:hover { color: #c9b8ff; }
+    .content a { color: #ffffff; text-decoration: underline; text-underline-offset: 0.18em; }
+    .content figure { margin: 0 0 1.6em; }
+    .content pre { margin-bottom: 1.2em; }
+    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #9a9a9a; border-radius: 999px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #ffffff; }
+    .pill:hover { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
+    .pill--solid { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
+    .pill--solid:hover { background: #c9b8ff; border-color: #c9b8ff; }
+    @media (max-width: 768px) { .section { padding: 2rem 1.25rem; } .hero-body { padding: 2rem 1.25rem; } .back-link { margin-left: 20px; } }
+  </style>
+</head>
+<body>
+
+<a class="back-link" href="/publications/">&larr; Publications</a>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: white">Auto-Tuned Primal-Dual Successive Convexification</h1>
+          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #999999">for Powered Descent Guidance</h2>
+          <div class="is-size-5 publication-authors">
+              <span class="author-block"><a href="/" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Skye Mceowen</a>,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Carlos J. Morales,</span>
+              <span class="author-block"><a href="https://www.linkedin.com/in/daniel-calderone-5753458b/" target="_blank" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Daniel J. Calderone</a>,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Samet Uzun,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Edgerton M. Cook,</span>
+              <span class="author-block"><a href="https://www.aa.washington.edu/facultyfinder/behcet-acikmese" target="_blank" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Beh&#231;et A&#231;&#305;kme&#351;e</a></span>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px)">AIAA SciTech 2026 Forum, Paper 0972</span>
+          </div>
+          <hr style="border-top: 1px solid #ffffff; margin-top: 1rem; margin-bottom: 1rem;">
+          <div class="publication-links" style="display: flex; justify-content: center; margin-top: 3rem;">
+            <a href="https://doi.org/10.2514/6.2026-0972" target="_blank" class="external-link" style="margin: 0 18px;">
+              <div style="display: flex; flex-direction: column; align-items: center;">
+                <div style="position: relative;" class="responsive-icon">
+                  <img src="static/images/paper.png" alt="Paper" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; border: none;">
+                </div>
+                <span style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Paper</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="abstract">
+  <div class="container is-max-desktop content">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Abstract</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">This paper presents discrete-time and continuous-time variants of an auto-tuned primal-dual successive convexification algorithm (AutoSCvx) for powered-descent guidance with signal temporal logic specifications. Virtual controls are commonly introduced to maintain the feasibility of the linearized dynamics, yet their penalty weights typically require manual tuning. We show that both variants (DT-AutoSCvx and CT-AutoSCvx) can automatically tune these penalties through closed-form updates, marking the first application of AutoSCvx to virtual control buffering of the dynamics rather than only to terminal state relaxation. Together, we propose a framework for nonconvex optimal control compatible with the following features: (1) auto-tuning of penalty weights for generalized constraint buffers, (2) a reformulation technique for continuous-time satisfaction of path constraints, (3) a smooth and exact parameterization of signal temporal logic specifications used for enforcing high-level mission constraints, and (4) treatment of time-interval length as a free decision variable. Numerical results across representative scenarios demonstrate that the approach produces dynamically consistent trajectories comparable to hand-tuned methods while significantly improving robustness and usability by eliminating manual penalty selection.</p>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="container is-max-desktop content">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Results</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Landing trajectory: a converged DT-AutoSCvx solution, showing the initial guess, the optimized nodes, and the nonlinear propagation.</p>
+    <img src="static/images/trajectory.png" alt="Powered descent trajectory" style="display: block; width: 100%; max-width: 650px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Discrete-time vs. continuous-time: the descent trajectories from DT-AutoSCvx and CT-AutoSCvx.</p>
+    <img src="static/images/dt_vs_ct.png" alt="DT vs CT trajectories" style="display: block; width: 100%; max-width: 650px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Altitude-triggered tilt constraint: tilt angle against height with the triggered limit (dashed), for the discrete-time method (first) and the continuous-time method (second). The discrete-time method shows intersample constraint violation.</p>
+    <img src="static/images/stc_dt.png" alt="Tilt angle, discrete-time" style="display: block; width: 100%; max-width: 600px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <img src="static/images/stc_ct.png" alt="Tilt angle, continuous-time" style="display: block; width: 100%; max-width: 600px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p style="font-family: 'Computer Modern Sans'; color: #b8b8b8;"><a href="/publications/" style="color: #ffffff;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #ffffff;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

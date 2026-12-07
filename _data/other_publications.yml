@@ -1,0 +1,40 @@
+# Papers without their own page, listed at the bottom of /publications/.
+- authors: "A. G. Kamath, J. A. Doll, P. Elango, T. Kim, S. Mceowen, Y. Yu, T. P. Reynolds, G. F. Mendeck, J. M. Carson III, M. Mesbahi, et al."
+  year: 2025
+  title: "Onboard Dual Quaternion Guidance for Rocket Landing"
+  venue: "arXiv:2508.10439"
+  url: "https://arxiv.org/abs/2508.10439"
+- authors: "Y. Yu, K. Nagpal, S. Mceowen, B. Açıkmeşe, and U. Topcu"
+  year: 2023
+  title: "Real-Time Quadrotor Trajectory Optimization With Time-Triggered Corridor Constraints"
+  venue: "Journal of Guidance, Control, and Dynamics, 46(6), 1197–1205"
+- authors: "A. G. Kamath, P. Elango, Y. Yu, S. Mceowen, G. M. Chari, J. M. Carson III, and B. Açıkmeşe"
+  year: 2023
+  title: "Real-Time Sequential Conic Optimization for Multi-Phase Rocket Landing Guidance"
+  venue: "IFAC-PapersOnLine, 56(2), 3118–3125"
+  url: "https://arxiv.org/abs/2212.00375"
+- authors: "S. Mceowen, A. G. Kamath, P. Elango, T. Kim, S. C. Buckner, and B. Açıkmeşe"
+  year: 2023
+  title: "High-Accuracy 3-DoF Hypersonic Reentry Guidance via Sequential Convex Programming"
+  venue: "AIAA SciTech 2023 Forum, Paper 0300"
+  url: "https://doi.org/10.2514/6.2023-0300"
+- authors: "A. G. Kamath, P. Elango, T. Kim, S. Mceowen, Y. Yu, J. M. Carson, and M. Mesbahi"
+  year: 2023
+  title: "Customized Real-Time First-Order Methods for Onboard Dual Quaternion–Based 6-DoF Powered-Descent Guidance"
+  venue: "AIAA SciTech 2023 Forum, Paper 2003"
+  url: "https://doi.org/10.2514/6.2023-2003"
+- authors: "S. Mceowen and B. Açıkmeşe"
+  year: 2022
+  title: "Hypersonic Entry Trajectory Optimization via Successive Convexification With Abstracted Control"
+  venue: "AIAA SciTech 2022 Forum, Paper 0950"
+  url: "https://doi.org/10.2514/6.2022-0950"
+- authors: "S. Mceowen, D. Sullivan, D. Calderone, M. Szmuk, O. Sheridan, B. Açıkmeşe, and B. Chasnov"
+  year: 2022
+  title: "Visual Modeling System for Optimization-Based Real-Time Trajectory Planning for Autonomous Aerial Drones"
+  venue: "IEEE Aerospace Conference (AERO), 1–9"
+  url: "https://doi.org/10.1109/AERO53065.2022.9843495"
+- authors: "M. Szmuk, D. Malyuta, T. P. Reynolds, M. S. Mceowen, and B. Açıkmeşe"
+  year: 2019
+  title: "Real-Time Quadrotor Path Planning Using Convex Optimization and Compound State-Triggered Constraints"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 7666–7673"
+  url: "https://doi.org/10.1109/IROS40897.2019.8967706"

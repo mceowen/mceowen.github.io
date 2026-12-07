@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Improved Auto-Tuned Successive Convexification for Entry Guidance with Continuous-Time Constraint Satisfaction | Skye Mceowen</title>
+  <meta name="description" content="Improved Auto-Tuned Successive Convexification for Entry Guidance with Continuous-Time Constraint Satisfaction. In preparation for the Journal of Guidance, Control, and Dynamics (JGCD).">
+  <meta property="og:title" content="Improved Auto-Tuned Successive Convexification for Entry Guidance with Continuous-Time Constraint Satisfaction"/>
+  <meta property="og:description" content="In preparation for the Journal of Guidance, Control, and Dynamics (JGCD)"/>
+  <meta property="og:url" content="https://mceowen.space/papers/ctcs_jgcd/"/>
+  <meta property="og:image" content="https://mceowen.space/papers/ctcs_jgcd/static/images/thumb.png"/>
+  <link rel="canonical" href="https://mceowen.space/papers/ctcs_jgcd/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2b2b'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23f4f4f4'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
+  <link rel="stylesheet" href="../autoscvx_jgcd/static/css/bulma.min.css">
+  <link rel="stylesheet" href="../autoscvx_jgcd/static/css/index.css">
+  <style>
+    .responsive-icon { width: 150px; height: 150px; }
+    @media (max-width: 1000px) { .responsive-icon { width: 75px; height: 75px; } }
+    @media (max-width: 600px) { .responsive-icon { width: 50px; height: 50px; } }
+    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #b8b8b8; }
+    .back-link:hover, .content a:hover, .author-block a:hover { color: #c9b8ff; }
+    .content a { color: #ffffff; text-decoration: underline; text-underline-offset: 0.18em; }
+    .content figure { margin: 0 0 1.6em; }
+    .content pre { margin-bottom: 1.2em; }
+    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #9a9a9a; border-radius: 999px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #ffffff; }
+    .pill:hover { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
+    .pill--solid { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
+    .pill--solid:hover { background: #c9b8ff; border-color: #c9b8ff; }
+    @media (max-width: 768px) { .section { padding: 2rem 1.25rem; } .hero-body { padding: 2rem 1.25rem; } .back-link { margin-left: 20px; } }
+  </style>
+</head>
+<body>
+
+<a class="back-link" href="/publications/">&larr; Publications</a>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: white">Improved Auto-Tuned Successive Convexification for Entry Guidance</h1>
+          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #999999">with Continuous-Time Constraint Satisfaction</h2>
+          <div class="is-size-5 publication-authors">
+              <span class="author-block"><a href="/" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Skye Mceowen</a>,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Carlos J. Morales,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Breanna J. Johnson,</span>
+              <span class="author-block"><a href="https://www.linkedin.com/in/daniel-calderone-5753458b/" target="_blank" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Daniel J. Calderone</a>,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Edgerton M. Cook,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">John M. Carson,</span>
+              <span class="author-block"><a href="https://www.aa.washington.edu/facultyfinder/behcet-acikmese" target="_blank" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Beh&#231;et A&#231;&#305;kme&#351;e</a></span>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px)">In preparation for the Journal of Guidance, Control, and Dynamics (JGCD)</span>
+          </div>
+          <hr style="border-top: 1px solid #ffffff; margin-top: 1rem; margin-bottom: 1rem;">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="abstract">
+  <div class="container is-max-desktop content">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Abstract</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">In this work, we present an auto-tuning hypersonic entry guidance framework that enforces continuous-time constraint satisfaction. In this study, we merge two existing methodologies, AutoSCvx for penalty-weight autotuning and CT-SCvx for continuous-time constraint enforcement, into a unified successive convexification framework: CT-AutoSCvx. This combination removes the need for dense temporal grids, mesh refinement, or manually tuned penalty weights. The resulting algorithm provides three key capabilities for reentry trajectory optimization: (1) continuous-time satisfaction of nonlinear path constraints, (2) automatic tuning of the virtual-buffer penalties associated with the augmented constraints, and (3) treatment of time-interval dilation as an augmented control input. The proposed framework additionally incorporates augmented-Lagrangian-style linear penalty updates and adaptive quadratic penalty targeting to improve convergence and reduce the number of user-defined hyperparameters. Numerical results are presented for a conceptual human-scale Mars entry vehicle with both 3-degree-of-freedom and pseudo-6-degree-of-freedom models, including a large-scale dispersed simulation study.</p>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="container is-max-desktop content">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Results</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Path constraints: continuous-time heat rate, dynamic pressure, and aerodynamic load histories for the standalone CT-AutoSCvx case.</p>
+    <img src="static/images/path.png" alt="Path constraint histories" style="display: block; width: 100%; max-width: 900px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Dispersion study: path constraint histories comparing discrete-time and continuous-time AutoSCvx.</p>
+    <img src="static/images/dispersed_path.png" alt="Dispersed path constraints" style="display: block; width: 100%; max-width: 900px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">This paper extends our <a href="/papers/ctcs_scitech/">SciTech 2026 paper</a>.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p style="font-family: 'Computer Modern Sans'; color: #b8b8b8;"><a href="/publications/" style="color: #ffffff;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #ffffff;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

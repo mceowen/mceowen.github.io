@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto-tuned Pseudospectral Successive Convexification for Multiphase Trajectory Optimization | Skye Mceowen</title>
+  <meta name="description" content="Auto-tuned Pseudospectral Successive Convexification for Multiphase Trajectory Optimization. AIAA SciTech 2027 Forum (forthcoming).">
+  <meta property="og:title" content="Auto-tuned Pseudospectral Successive Convexification for Multiphase Trajectory Optimization"/>
+  <meta property="og:description" content="AIAA SciTech 2027 Forum (forthcoming)"/>
+  <meta property="og:url" content="https://mceowen.space/papers/pseudospectral_scitech/"/>
+  <meta property="og:image" content="https://mceowen.space/papers/pseudospectral_scitech/static/images/thumb.png"/>
+  <link rel="canonical" href="https://mceowen.space/papers/pseudospectral_scitech/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2b2b'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23f4f4f4'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
+  <link rel="stylesheet" href="../autoscvx_jgcd/static/css/bulma.min.css">
+  <link rel="stylesheet" href="../autoscvx_jgcd/static/css/index.css">
+  <style>
+    .responsive-icon { width: 150px; height: 150px; }
+    @media (max-width: 1000px) { .responsive-icon { width: 75px; height: 75px; } }
+    @media (max-width: 600px) { .responsive-icon { width: 50px; height: 50px; } }
+    .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #b8b8b8; }
+    .back-link:hover, .content a:hover, .author-block a:hover { color: #c9b8ff; }
+    .content a { color: #ffffff; text-decoration: underline; text-underline-offset: 0.18em; }
+    .content figure { margin: 0 0 1.6em; }
+    .content pre { margin-bottom: 1.2em; }
+    .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #9a9a9a; border-radius: 999px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #ffffff; }
+    .pill:hover { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
+    .pill--solid { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
+    .pill--solid:hover { background: #c9b8ff; border-color: #c9b8ff; }
+    @media (max-width: 768px) { .section { padding: 2rem 1.25rem; } .hero-body { padding: 2rem 1.25rem; } .back-link { margin-left: 20px; } }
+  </style>
+</head>
+<body>
+
+<a class="back-link" href="/publications/">&larr; Publications</a>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title" style="font-family: 'Computer Modern Sans'; font-size: clamp(28px, 3vw, 42px); color: white">Auto-tuned Pseudospectral Successive Convexification</h1>
+          <h2 class="subtitle is-2 publication-subtitle" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: #999999">for Multiphase Trajectory Optimization</h2>
+          <div class="is-size-5 publication-authors">
+              <span class="author-block"><a href="/" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Skye Mceowen</a>,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Pranav Ramasahayam,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Carlos J. Morales,</span>
+              <span class="author-block"><a href="https://www.aa.washington.edu/facultyfinder/behcet-acikmese" target="_blank" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px);">Beh&#231;et A&#231;&#305;kme&#351;e</a>,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Riccardo Minnozzi,</span>
+              <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px); color: white;">Marco Sagliano</span>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block" style="font-family: Computer Modern Sans; font-size: clamp(16px, 1.39vw, 20px)">AIAA SciTech 2027 Forum (forthcoming)</span>
+          </div>
+          <hr style="border-top: 1px solid #ffffff; margin-top: 1rem; margin-bottom: 1rem;">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="abstract">
+  <div class="container is-max-desktop content">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Abstract</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">We study pseudospectral trajectory-optimization transcriptions within an auto-tuned successive convexification framework, comparing global and piecewise collocation against multiple shooting. Fourteen variants are formed by pairing these transcriptions with different constraint-relaxation strategies and initial-guess choices, including hybrid pipelines in which a collocation seed stage supplies the trajectory from which a multiple-shooting final stage begins. We compare solve times and objective values for powered descent, parachute-assisted landing, and a solar-sail orbit transfer. We check constraints by independently replaying the optimized controls. A piecewise collocation variant passes the replay checks on both nominal landing problems, while standalone global collocation passes on neither. On both landing problems, multiple shooting refined a converged piecewise collocation trajectory to achieve the smallest touchdown misses. The solar-sail transfer illustrates a second role for collocation. Even before convergence, a collocation seed can provide a starting trajectory from which shooting succeeds when direct initialization fails.</p>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="container is-max-desktop content">
+    <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Results</h2>
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Solve time and cost: solve time and physical cost by method. Circles and crosses mark trajectories that passed and failed the replay checks, and colors identify the first-stage transcription.</p>
+    <img src="static/images/runtime_cost.png" alt="Solve time and cost" style="display: block; width: 100%; max-width: 900px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+    <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Parachute and powered descent: histories for each method. A tick on each thrust history marks parachute release.</p>
+    <img src="static/images/parachute.png" alt="Parachute and powered descent histories" style="display: block; width: 100%; max-width: 900px; margin: 10px auto 24px; padding: 10px; background: #fff; border-radius: 6px;">
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p style="font-family: 'Computer Modern Sans'; color: #b8b8b8;"><a href="/publications/" style="color: #ffffff;">&larr; Publications</a> &nbsp;&middot;&nbsp; <a href="/" style="color: #ffffff;">Skye Mceowen</a> &nbsp;&middot;&nbsp; &copy; 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

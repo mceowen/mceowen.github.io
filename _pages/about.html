@@ -1,0 +1,48 @@
+---
+layout: site
+permalink: /
+title: ""
+description: "Skye Mceowen: guidance, navigation and control engineer working on trajectory optimization for entry, descent, and landing."
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<section class="hero">
+  <img class="hero__photo" src="/images/headshot2-1000.jpg" alt="Skye Mceowen" width="750" height="1000">
+  <div class="hero__body">
+    <h1>{{ site.author.name }}</h1>
+    <p class="hero__role">{{ site.author.bio }}</p>
+    <p class="hero__meta">{{ site.author.location }}<span aria-hidden="true"> &middot; </span>{{ site.author.email }}</p>
+
+    <p>I'm a guidance, navigation and control engineer at SpaceX. I recently finished my PhD in Aeronautics and Astronautics at the University of Washington, where I studied trajectory optimization for entry, descent, and landing in the Autonomous Controls Laboratory.</p>
+
+    <p>My research applies sequential convex programming to aerospace vehicles, from hypersonic entry to powered landing. It produced <a href="/papers/autoscvx_jgcd/">AutoSCvx</a>, a successive convexification algorithm that tunes its own penalty weights, and <a href="/papers/trajopt/">TrajOpt</a>, an open-source Python library for multiphase trajectory optimization. Along the way I managed the lab, led its drone and rover flight demonstrations, and spent time at NASA Johnson Space Center and Blue Origin.</p>
+
+    <p class="actions">
+      <a class="btn btn--primary" href="/publications/">Publications</a>
+      <a class="btn" href="/files/Skye%20Mceowen_Resume_Winter2025.pdf">Resume</a>
+      <a class="btn" href="/files/Skye%20Mceowen_CV_Winter2025.pdf">CV</a>
+      {% if site.author.googlescholar %}<a class="btn" href="{{ site.author.googlescholar }}">Google Scholar</a>{% endif %}
+      {% if site.author.github %}<a class="btn" href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2>Selected publications</h2>
+    <a href="/publications/">All publications &rarr;</a>
+  </div>
+  <ul class="papers">
+    {% for p in site.data.papers %}{% if p.featured %}{% include paper-card.html paper=p %}{% endif %}{% endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section__head">
+    <h2>Resume</h2>
+    <a href="/files/Skye%20Mceowen_Resume_Winter2025.pdf">Download PDF &rarr;</a>
+  </div>
+  <iframe class="resume" src="/files/Skye%20Mceowen_Resume_Winter2025.pdf#toolbar=0&navpanes=0&view=FitH" title="Resume of Skye Mceowen"></iframe>
+</section>

@@ -1,0 +1,11 @@
+<li>
+  <a class="paper" href="/papers/{{ include.paper.slug }}/">
+    <img class="paper__thumb" src="/papers/{{ include.paper.slug }}/static/images/thumb.png" alt="" loading="lazy">
+    <span class="paper__body">
+      <span class="paper__title">{{ include.paper.title }}</span>
+      <span class="paper__authors">{{ include.paper.authors }}</span>
+      <span class="paper__venue">{{ include.paper.venue }}</span>
+      {% if include.paper.note %}<span class="paper__note">{{ include.paper.note }}</span>{% endif %}
+    </span>
+  </a>
+</li>
