@@ -402,22 +402,63 @@ p { margin: 0 0 1em; }
 @media (max-width: 760px) {
   :root { --pad: 22px; }
   body { font-size: 17.5px; }
+  .eyebrow { font-size: 0.63em; letter-spacing: 0.05em; }
+
+  /* header scrolls away on phones so it does not cover the page */
+  .site-header { position: static; }
   .site-header__inner { padding-top: 12px; padding-bottom: 12px; }
   .site-nav { gap: 18px; }
-  .site-main { padding-top: 36px; }
-  .hero { grid-template-columns: 1fr; gap: 30px; }
-  .hero__media { order: -1; width: min(62%, 250px); }
-  .facts { margin-top: 56px; }
-  .facts li > a, .facts li > div { padding: 22px 16px; }
-  .facts__value { font-size: 1.9em; }
-  .section { margin-top: 68px; }
-  .section--tight { margin-top: 44px; }
+  .site-main { padding-top: 28px; }
+
+  /* hero: wide photo on top, then the text */
+  .hero { grid-template-columns: 1fr; gap: 26px; }
+  .hero__media { order: -1; }
+  .hero__photo { aspect-ratio: 5 / 4; object-position: 50% 12%; }
+  .actions { gap: 10px; }
+  .btn { padding: 0.58em 1em; }
+
+  /* highlights: one per row, value on the left */
+  .facts { grid-template-columns: 1fr; margin-top: 48px; }
+  .facts li + li { border-left: 0; border-top: 1px solid var(--line); }
+  .facts li > a,
+  .facts li > div {
+    display: grid;
+    grid-template-columns: 8.4em minmax(0, 1fr);
+    column-gap: 14px;
+    align-items: baseline;
+    padding: 16px 2px;
+  }
+  .facts__value { grid-row: 1 / span 2; font-size: 1.3em; }
+  .facts__label { margin-top: 0; }
+  .facts__note { grid-column: 2; margin-top: 0.25em; }
+
+  .section { margin-top: 64px; }
+  .section--tight { margin-top: 40px; }
+  .section__head { margin-bottom: 22px; }
   .section__head h2 { font-size: 1.9em; }
+  .page-lede { margin-top: 0.8em; }
+
   .work, .papers { grid-template-columns: 1fr; }
-  .paper__thumb { flex-basis: 80px; width: 80px; height: 104px; }
-  .contact { margin-top: 68px; padding: 42px 20px; }
+  .work { gap: 18px; }
+  .work__body { padding: 18px 18px 16px; }
+
+  /* publication cards: small thumbnail, more room for the text */
+  .paper { align-items: flex-start; gap: 14px; padding: 14px; }
+  .paper__thumb { flex-basis: 60px; width: 60px; height: 78px; margin-top: 3px; }
+  .paper__title { font-size: 1em; }
+
+  .refs { padding-left: 1.1em; }
+  .resume-actions { margin-top: 22px; }
+  .contact { margin-top: 64px; padding: 40px 20px; }
   .contact h2 { font-size: 2em; }
   .contact p.contact__email { font-size: 1em; }
+  .site-footer__inner { padding-top: 22px; padding-bottom: 32px; }
+}
+
+@media (max-width: 380px) {
+  .site-nav { gap: 12px; font-size: 0.86em; }
+  .btn { padding: 0.55em 0.8em; font-size: 0.86em; }
+  .actions { gap: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
