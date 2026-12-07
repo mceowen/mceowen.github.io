@@ -1,5 +1,5 @@
 body {
-  background-color: #ffffff;
+  background-color: #fbfaf7;
   color: #1d222b;
   width: 90%; /* Adjust this value as needed */
   margin: 0 auto; /* This centers the body */
@@ -11,7 +11,7 @@ body {
 }
 
 html {
-  background-color: #ffffff;
+  background-color: #fbfaf7;
 }
 
 html, body {
@@ -25,6 +25,10 @@ html, body {
   min-width: 40ex;
   max-width: 100ex;
   aspect-ratio: 16 / 9;
+}
+
+.content p, .content li {
+  line-height: 1.68;
 }
 
 #abstract {
@@ -41,7 +45,7 @@ html, body {
 }
 
 .footer {
-  background-color: #ffffff; /* Add this line */
+  background-color: #fbfaf7; /* Add this line */
 }
 
 #abstract h2 {
