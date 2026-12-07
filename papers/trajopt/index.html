@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://mceowen.space/papers/trajopt/"/>
   <meta property="og:image" content="https://mceowen.space/papers/trajopt/static/images/thumb.png"/>
   <link rel="canonical" href="https://mceowen.space/papers/trajopt/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2b2b'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23f4f4f4'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23131519'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ff9d5c'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
   <link rel="stylesheet" href="../autoscvx_jgcd/static/css/bulma.min.css">
   <link rel="stylesheet" href="../autoscvx_jgcd/static/css/index.css">
@@ -19,14 +19,14 @@
     @media (max-width: 1000px) { .responsive-icon { width: 75px; height: 75px; } }
     @media (max-width: 600px) { .responsive-icon { width: 50px; height: 50px; } }
     .back-link { display: inline-block; margin: 22px 0 0 26px; font-family: 'Computer Modern Sans'; font-size: 17px; color: #b8b8b8; }
-    .back-link:hover, .content a:hover, .author-block a:hover { color: #c9b8ff; }
+    .back-link:hover, .content a:hover, .author-block a:hover { color: #ff9d5c; }
     .content a { color: #ffffff; text-decoration: underline; text-underline-offset: 0.18em; }
     .content figure { margin: 0 0 1.6em; }
     .content pre { margin-bottom: 1.2em; }
     .pill { display: inline-block; margin: 0 6px 10px; padding: 0.45em 1.3em; border: 1px solid #9a9a9a; border-radius: 999px; font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.25vw, 19px); font-weight: bold; color: #ffffff; }
-    .pill:hover { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
-    .pill--solid { color: #2b2b2b; background: #ffffff; border-color: #ffffff; }
-    .pill--solid:hover { background: #c9b8ff; border-color: #c9b8ff; }
+    .pill:hover { color: #131519; background: #ffffff; border-color: #ffffff; }
+    .pill--solid { color: #131519; background: #ffffff; border-color: #ffffff; }
+    .pill--solid:hover { background: #ff9d5c; border-color: #ff9d5c; }
     @media (max-width: 768px) { .section { padding: 2rem 1.25rem; } .hero-body { padding: 2rem 1.25rem; } .back-link { margin-left: 20px; } }
   </style>
 </head>
@@ -64,7 +64,7 @@
   <div class="container is-max-desktop content">
     <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Overview</h2>
     <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">TrajOpt is a Python library for multiphase trajectory optimization using sequential convex programming (SCP). It provides a common implementation and analysis framework for the trajectory optimization problems in my dissertation, with built-in support for entry, descent, and landing. Its design separates the vehicle model from the mission, the numerical method, and the analysis, so each can be changed without rewriting the others.</p>
-    <pre style="font-size: clamp(13px, 1vw, 16px); background: #1c1c1c; color: #f1f1f1; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">pip install trajopt</code></pre>
+    <pre style="font-size: clamp(13px, 1vw, 16px); background: #0b0c0f; border: 1px solid #2e333d; color: #f1f1f1; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">pip install trajopt</code></pre>
   </div>
 </section>
 
@@ -80,7 +80,7 @@
   <div class="container is-max-desktop content">
     <h2 class="title" style="font-family: 'Computer Modern Sans'; font-size: clamp(24px, 2.5vw, 36px); color: white;">Quick Start</h2>
     <p style="font-family: 'Computer Modern Sans'; font-size: clamp(16px, 1.39vw, 20px); color: white;">Models are ordinary Python functions. A YAML file selects them and sets the mission, method, and analysis parameters.</p>
-    <pre style="font-size: clamp(13px, 1vw, 16px); background: #1c1c1c; color: #f1f1f1; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">from trajopt.trajectory_analyzer import TrajectoryAnalyzer
+    <pre style="font-size: clamp(13px, 1vw, 16px); background: #0b0c0f; border: 1px solid #2e333d; color: #f1f1f1; padding: 1em; border-radius: 6px; overflow-x: auto;"><code style="background: none; color: inherit;">from trajopt.trajectory_analyzer import TrajectoryAnalyzer
 
 traj = TrajectoryAnalyzer("config.yaml")
 traj.solve()

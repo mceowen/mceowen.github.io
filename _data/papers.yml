@@ -1,8 +1,12 @@
 # Papers with their own page under /papers/<slug>/.
-# category: journal | conference | software.  featured: shown on the home page.
+# category: journal | conference | software.
+# featured: shown on the home page, with card (figure), tag and summary.
 - slug: autoscvx_jgcd
-  category: journal
   featured: true
+  card: heat_rate.gif
+  tag: "Journal of Guidance, Control, and Dynamics · 2025"
+  summary: "A successive convexification algorithm for reentry guidance that tunes its own penalty weights, so the user does not have to."
+  category: journal
   title: "Autotuned Primal–Dual Successive Convexification for Reentry Guidance"
   authors: "Skye Mceowen, Daniel J. Calderone, Aman Tiwary, Jason S. K. Zhou, Taewan Kim, Purnanand Elango, Behçet Açıkmeşe"
   venue: "Journal of Guidance, Control, and Dynamics, 2025"
@@ -12,24 +16,29 @@
   authors: "Skye Mceowen, Carlos J. Morales, Breanna J. Johnson, Daniel J. Calderone, Edgerton M. Cook, John M. Carson, Behçet Açıkmeşe"
   venue: "In preparation for the Journal of Guidance, Control, and Dynamics"
 - slug: multiphase_scitech
-  category: conference
   featured: true
+  card: card.png
+  tag: "AIAA SciTech · 2027"
+  summary: "Entry, parachute descent, and powered landing optimized together as linked flight phases, for a Mars Sample Return Lander-like mission."
+  category: conference
   title: "Multiphase Entry, Descent and Landing for Mars Science Missions"
   authors: "Skye Mceowen, Pranav Ramasahayam, Carlos J. Morales, Behçet Açıkmeşe, Pardhasai Chadalavada, Rafael Lugo, Gavin F. Mendeck"
   venue: "AIAA SciTech Forum, 2027 (forthcoming)"
 - slug: pseudospectral_scitech
   category: conference
-  featured: true
   title: "Auto-tuned Pseudospectral Successive Convexification for Multiphase Trajectory Optimization"
   authors: "Skye Mceowen, Pranav Ramasahayam, Carlos J. Morales, Behçet Açıkmeşe, Riccardo Minnozzi, Marco Sagliano"
   venue: "AIAA SciTech Forum, 2027 (forthcoming)"
 - slug: ctcs_scitech
   category: conference
-  featured: true
   title: "Auto-Tuned Successive Convexification for Entry Guidance with Continuous-Time Constraint Satisfaction"
   authors: "Skye Mceowen, Carlos J. Morales, Breanna J. Johnson, Daniel J. Calderone, Edgerton M. Cook, John M. Carson, Behçet Açıkmeşe"
   venue: "AIAA SciTech Forum, 2026"
 - slug: pdg_scitech
+  featured: true
+  card: card.png
+  tag: "AIAA SciTech · 2026"
+  summary: "Auto-tuned powered descent guidance in discrete and continuous time, with logic-based constraints such as altitude-triggered tilt limits."
   category: conference
   title: "Auto-Tuned Primal–Dual Successive Convexification for Powered Descent Guidance"
   authors: "Skye Mceowen, Carlos J. Morales, Daniel J. Calderone, Samet Uzun, Edgerton M. Cook, Behçet Açıkmeşe"
@@ -39,7 +48,7 @@
   title: "Auto-Tuned Primal–Dual Successive Convexification for Hypersonic Reentry Guidance"
   authors: "Skye Mceowen, Daniel J. Calderone, Aman Tiwary, Jason S. Zhou, Taewan Kim, Purnanand Elango, Behçet Açıkmeşe"
   venue: "AIAA SciTech Forum, 2025"
-  note: "Best Graduate Student Paper (GNC) and Best Professional Paper (AFM)"
+  note: "Two AIAA best paper awards"
 - slug: trajopt
   category: software
   title: "TrajOpt: A Python Library for Multiphase Trajectory Optimization"
