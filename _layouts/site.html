@@ -23,9 +23,9 @@
   <body>
     <header class="site-header">
       <div class="site-header__inner">
-        <a class="site-header__name" href="/">{{ site.title }}<span>, PhD</span></a>
+        {% if page.url == "/" %}<a class="site-header__name" href="/" aria-current="page">About Me</a>{% else %}<a class="site-header__name" href="/">{{ site.title }}<span>, PhD</span></a>{% endif %}
         <nav class="site-nav" aria-label="Main">
-          <a href="/"{% if page.url == "/" %} class="is-active"{% endif %}>About</a>
+          {% unless page.url == "/" %}<a href="/">About</a>{% endunless %}
           <a href="/publications/"{% if page.url == "/publications/" %} class="is-active"{% endif %}>Publications</a>
           <a class="site-nav__cta" href="/files/Skye%20Mceowen_Resume_Winter2025.pdf">Resume</a>
         </nav>
