@@ -12,7 +12,7 @@ redirect_from:
   <div class="hero__text">
     <p class="eyebrow">{{ site.author.bio }}</p>
     <h1>{{ site.author.name }}<span class="hero__cred">, PhD</span></h1>
-    <p>I'm a guidance, navigation and control engineer at SpaceX. I recently finished my PhD in Aeronautics and Astronautics at the University of Washington, advised by <a href="https://aero.berkeley.edu/people/behcet-acikmese/">Dr. Behçet Açıkmeşe</a>.</p>
+    <p>I'm a {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">guidance, navigation and control engineer at SpaceX</a>{% else %}guidance, navigation and control engineer at SpaceX{% endif %}. I recently finished my PhD in Aeronautics and Astronautics at the University of Washington, advised by <a href="https://aero.berkeley.edu/people/behcet-acikmese/">Dr. Behçet Açıkmeşe</a>.</p>
 
     <p>My research applied sequential convex programming to aerospace vehicles, from hypersonic entry to powered landing. It produced <a href="/papers/autoscvx_jgcd/">AutoSCvx</a>, a successive convexification algorithm that tunes its own penalty weights, and <a href="/papers/trajopt/">TrajOpt</a>, an open-source Python library for multiphase trajectory optimization. Along the way I managed the Autonomous Controls Lab hardware lab, led drone flight demonstrations, and spent time at NASA Johnson Space Center and the commercial space industry.</p>
 
@@ -20,6 +20,7 @@ redirect_from:
       <a class="btn btn--primary" href="/publications/">View publications</a>
       <a class="btn" href="/files/Skye%20Mceowen_Resume_Winter2025.pdf">Resume</a>
       <a class="btn" href="/files/Skye%20Mceowen_CV_Winter2025.pdf">CV</a>
+      {% if site.author.linkedin %}<a class="btn" href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>{% endif %}
     </p>
     <p class="hero__meta">{{ site.author.location }}<span class="hero__meta-sep" aria-hidden="true"> &middot; </span><span class="hero__meta-email">{{ site.author.email }}</span></p>
   </div>
@@ -106,5 +107,6 @@ redirect_from:
   <p class="contact__links">
     {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}">Google Scholar</a>{% endif %}
     {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+    {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>{% endif %}
   </p>
 </section>
